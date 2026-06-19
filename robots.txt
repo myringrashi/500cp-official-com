@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myringrashi.github.io/500cp-official-com/sitemap.xml
